@@ -11,6 +11,25 @@
     <title>Yu-Hang Zhang | Bioinformatics &amp; Project Leadership</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="stylesheet" href="styles.css" />
+    <style>
+      .fieldguide{background:#e8eee8}.fieldguide .section-heading{margin-bottom:18px}
+      .guide-lead{max-width:740px;margin:0 0 32px;color:#405a57}
+      .method-index,.appointments{border-top:1px solid #adbfba}
+      .method-index details,.appointments>div{border-bottom:1px solid #adbfba}
+      .method-index summary{cursor:pointer;display:flex;gap:20px;align-items:center;list-style:none;padding:20px 0}
+      .method-index summary::-webkit-details-marker{display:none}
+      .method-index summary span,.appointments span{color:#36685e;font:600 13px var(--sans)}
+      .method-index summary b{font:normal clamp(23px,2.4vw,32px)/1.18 var(--serif)}
+      .method-index summary:after{content:'+';margin-left:auto;font:26px var(--sans);color:#36685e}
+      .method-index details[open] summary:after{content:'−'}
+      .method-index details>div{padding:0 0 26px 38px;max-width:840px}
+      .method-index h3,.appointments h3{font:600 18px/1.4 var(--sans);margin:4px 0}
+      .method-index p,.appointments p{color:#445f5a;margin:6px 0 0}
+      .guide-links{display:flex;gap:12px 22px;flex-wrap:wrap;margin-top:15px;font-size:14px;font-weight:600;color:#156052}
+      .guide-links a:hover{text-decoration:underline}.appointments>div{padding:18px 0}
+      .service{background:#f8f8f1}
+      @media(max-width:650px){.method-index details>div{padding-left:0}.method-index summary{gap:12px}.site-header nav .guide-nav{display:none}}
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -21,6 +40,7 @@
           <a href="#expertise">Expertise</a>
           <a href="#work">Selected work</a>
           <a href="#research">Research</a>
+          <a class="guide-nav" href="#methods">Methods</a>
           <a class="nav-contact" href="mailto:zhangyh825@gmail.com">Contact</a>
         </nav>
       </div>
@@ -103,7 +123,7 @@
 
       <section class="section research" id="research" aria-labelledby="research-title">
         <div class="container research-grid">
-          <div class="research-intro"><p class="section-kicker">03 / RESEARCH</p><h2 id="research-title">Research with<br /><em>real-world reach.</em></h2><p>Selected peer-reviewed work connecting computational methods with respiratory disease and cell biology.</p><a class="text-link dark" href="https://scholar.google.com/citations?user=8SV7IWsAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">View Google Scholar <span aria-hidden="true">↗</span></a></div>
+          <div class="research-intro"><p class="section-kicker">03 / RESEARCH</p><h2 id="research-title">Research with<br /><em>real-world reach.</em></h2><p>Selected peer-reviewed work connecting computational methods with respiratory disease and cell biology.</p><a class="text-link dark" href="https://scholar.google.com/citations?user=8SV7IWsAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">View Google Scholar <span aria-hidden="true">↗</span></a><div class="guide-links"><a href="#methods">Methods ↓</a><a href="#service">Academic service ↓</a></div></div>
           <div class="publication-list">
             <a class="publication" href="https://doi.org/10.1016/j.ebiom.2025.105800" target="_blank" rel="noopener noreferrer"><div><span class="publication-meta">2025 · eBioMedicine</span><h3>Proteomic biomarkers of emphysema-predominant and non-emphysema-predominant COPD</h3></div><span class="publication-arrow" aria-hidden="true">↗</span></a>
             <a class="publication" href="https://doi.org/10.1165/rcmb.2022-0302OC" target="_blank" rel="noopener noreferrer"><div><span class="publication-meta">2023 · American Journal of Respiratory Cell and Molecular Biology</span><h3>Integrating genetics, transcriptomics, and proteomics in lung tissue to investigate COPD</h3></div><span class="publication-arrow" aria-hidden="true">↗</span></a>
@@ -112,7 +132,70 @@
         </div>
       </section>
 
-      <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="container contact-grid"><div><p class="section-kicker">04 / CONNECT</p><h2 id="contact-title">Have a hard question<br />in your data?</h2><p>Let’s talk about the biological question, the datasets, and what a useful answer would look like.</p></div><div class="contact-action"><a class="contact-email" href="mailto:zhangyh825@gmail.com?subject=Bioinformatics%20consulting%20inquiry">zhangyh825@gmail.com <span aria-hidden="true">↗</span></a><div class="social-links"><a href="https://github.com/YHZhang1992" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/yu-hang-zhang-422081a1/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://scholar.google.com/citations?user=8SV7IWsAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a><a href="https://orcid.org/0000-0003-3825-0796" target="_blank" rel="noopener noreferrer">ORCID <span aria-hidden="true">↗</span></a></div></div></div></section>
+      <section class="section fieldguide" id="methods" aria-labelledby="methods-title">
+        <div class="container">
+          <div class="section-heading"><div><p class="section-kicker">04 / METHODS</p><h2 id="methods-title">Research questions <em>by method.</em></h2></div></div>
+          <p class="guide-lead">Explore eight areas of computational biology. Each entry connects a question with selected research, a public code example or a method reference. The examples cover parts of each topic.</p>
+          <div class="method-index">
+            <details open>
+              <summary><span>01</span><b>Statistical genetics</b></summary>
+              <div><h3>Which genetic signals connect a trait to a molecular change?</h3><p>GWAS identifies trait-associated regions. Expression and protein QTLs (eQTLs and pQTLs) connect variants to molecular measurements. Colocalization evaluates whether those associations may share a signal.</p>
+                <div class="guide-links"><a href="https://doi.org/10.1165/rcmb.2022-0302OC" target="_blank" rel="noopener noreferrer">Lung multi-omics study ↗</a><a href="https://github.com/YHZhang1992/Multi-Omics-Integration" target="_blank" rel="noopener noreferrer">QTL examples ↗</a></div></div>
+            </details>
+            <details>
+              <summary><span>02</span><b>Transcriptomics &amp; splicing</b></summary>
+              <div><h3>How well does a mouse model reflect human disease?</h3><p>Human-to-mouse translation depends on ortholog mapping and matching tissue context. Alternative splicing adds another comparison, since isoform usage can change even when total expression stays stable.</p>
+                <div class="guide-links"><a href="https://github.com/YHZhang1992/Comprehensive-MoA-Exploration" target="_blank" rel="noopener noreferrer">Cross-species example ↗</a><a href="https://github.com/YHZhang1992/Single-Cell-RNA-Sequencing" target="_blank" rel="noopener noreferrer">Single-cell workflow ↗</a></div></div>
+            </details>
+            <details>
+              <summary><span>03</span><b>Proteomics</b></summary>
+              <div><h3>Which protein signals replicate in a second cohort?</h3><p>Mass spectrometry, Olink and SomaScan measure proteins in different ways. In our COPD study, 64 of 124 plasma protein associations identified in COPDGene replicated in SPIROMICS.</p>
+                <div class="guide-links"><a href="https://doi.org/10.1016/j.ebiom.2025.105800" target="_blank" rel="noopener noreferrer">Plasma study ↗</a><a href="https://pubmed.ncbi.nlm.nih.gov/34668408/" target="_blank" rel="noopener noreferrer">Lung tissue study ↗</a></div></div>
+            </details>
+            <details>
+              <summary><span>04</span><b>Multi-omics integration</b></summary>
+              <div><h3>Which features carry related information across assays?</h3><p>DIABLO learns sparse components for a shared classification task across matched samples. Cross-omics consensus networks ask a complementary question about molecular relationships shared across assays.</p>
+                <div class="guide-links"><a href="https://github.com/YHZhang1992/Multi-Omics-Integration" target="_blank" rel="noopener noreferrer">Integration repository ↗</a><a href="https://mixomics.org/mixdiablo/" target="_blank" rel="noopener noreferrer">DIABLO reference ↗</a></div></div>
+            </details>
+            <details>
+              <summary><span>05</span><b>Network biology</b></summary>
+              <div><h3>Which relationships persist across tissues or groups?</h3><p>Weighted gene co-expression network analysis (WGCNA) identifies modules. Consensus analysis finds shared modules, while preservation analysis tests a reference module in another group. Protein–protein interaction networks add context for biomarker prioritization. PANDA and REVEAL offer different models of gene regulation, beyond pairwise correlation.</p>
+                <div class="guide-links"><a href="https://github.com/YHZhang1992/General-network-screening-and-visualization" target="_blank" rel="noopener noreferrer">Interaction networks ↗</a><a href="https://pubmed.ncbi.nlm.nih.gov/23741402/" target="_blank" rel="noopener noreferrer">PANDA paper ↗</a><a href="https://pubmed.ncbi.nlm.nih.gov/9697168/" target="_blank" rel="noopener noreferrer">REVEAL paper ↗</a></div></div>
+            </details>
+            <details>
+              <summary><span>06</span><b>Mixed models &amp; trials</b></summary>
+              <div><h3>How should repeated observations from one person be represented?</h3><p>Mixed-effects models describe variation within and between participants. MMRM summarizes change across visits, while GLMMs accommodate outcomes such as binary response. For repeated gene expression measurements, dream estimates gene-specific variance components and limma’s duplicateCorrelation uses a shared correlation estimate.</p>
+                <div class="guide-links"><a href="https://github.com/YHZhang1992/Longitudinal-Clinical-Biomarker-Analysis" target="_blank" rel="noopener noreferrer">Longitudinal examples ↗</a><a href="https://github.com/YHZhang1992/General-Mixed-Effects-Modeling" target="_blank" rel="noopener noreferrer">Mixed models ↗</a></div></div>
+            </details>
+            <details>
+              <summary><span>07</span><b>Machine learning &amp; AI</b></summary>
+              <div><h3>Can a model predict outcomes for new patients or future visits?</h3><p>Longitudinal time-series models need a clear prediction horizon. Convolutional neural networks (CNNs) assume meaningful local patterns. Large language model (LLM) predictions need evaluation against established baselines with information available at prediction time.</p>
+                <div class="guide-links"><a href="https://github.com/YHZhang1992/Machine-Learning-Classification" target="_blank" rel="noopener noreferrer">Classification workflow ↗</a><a href="https://github.com/YHZhang1992/Generative-AI-trials" target="_blank" rel="noopener noreferrer">Decision support example ↗</a></div></div>
+            </details>
+            <details>
+              <summary><span>08</span><b>Visualization</b></summary>
+              <div><h3>Which comparison should a reader see first?</h3><p>Interval plots show effect sizes and uncertainty. Trajectories make changes over time visible, while heatmaps and network views show relationships among molecular features.</p>
+                <div class="guide-links"><a href="https://github.com/YHZhang1992/General-network-screening-and-visualization" target="_blank" rel="noopener noreferrer">Network visualization ↗</a></div></div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="section service" id="service" aria-labelledby="service-title">
+        <div class="container research-grid">
+          <div class="research-intro"><p class="section-kicker">05 / ACADEMIC SERVICE</p><h2 id="service-title">Editorial work <em>and peer review.</em></h2>
+          <p>Five editorial appointments across four journals, spanning precision medicine, cancer immunotherapy and computational biology.</p>
+          <p>My ORCID record documents 14 peer reviews across eight journals from 2019 to 2022.</p>
+          <a class="text-link dark" href="https://orcid.org/0000-0003-3825-0796" target="_blank" rel="noopener noreferrer">View ORCID ↗</a></div>
+          <div class="appointments">
+            <div><span>2023–2024 · Review Editor</span><h3>Frontiers in Analytical Science</h3><p>Multi-omics for cancer subtyping, prognosis and diagnosis</p></div>
+            <div><span>2023 · Guest Associate Editor</span><h3>Frontiers in Genetics</h3><p>Biomarkers for cancer immunotherapy, Volume II</p></div>
+            <div><span>2022–2023 · Guest Associate Editor</span><h3>Frontiers in Medicine</h3><p>Multi-omics and precision medicine in age-related diseases</p></div>
+            <div><span>2022–2023 · Guest Editor</span><h3>BioMed Research International</h3><p>Deep learning in precision medicine</p></div>
+            <div><span>2022 · Guest Associate Editor</span><h3>Frontiers in Genetics</h3><p>Machine learning for epigenetic biomarkers in disease and development</p></div>
+          </div>
+        </div>
+      </section>
+      <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="container contact-grid"><div><p class="section-kicker">06 / CONNECT</p><h2 id="contact-title">Have a hard question<br />in your data?</h2><p>Let’s talk about the biological question, the datasets, and what a useful answer would look like.</p></div><div class="contact-action"><a class="contact-email" href="mailto:zhangyh825@gmail.com?subject=Bioinformatics%20consulting%20inquiry">zhangyh825@gmail.com <span aria-hidden="true">↗</span></a><div class="social-links"><a href="https://github.com/YHZhang1992" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/yu-hang-zhang-422081a1/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://scholar.google.com/citations?user=8SV7IWsAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a><a href="https://orcid.org/0000-0003-3825-0796" target="_blank" rel="noopener noreferrer">ORCID <span aria-hidden="true">↗</span></a></div></div></div></section>
     </main>
 
     <footer class="site-footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Yu-Hang Zhang</span><span>Bioinformatics · Project leadership · Boston, MA</span><a href="#top">Back to top ↑</a></div></footer>
