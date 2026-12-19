@@ -6,6 +6,8 @@ A static, responsive personal website for GitHub Pages. It has no build step or 
 
 ## [Methods and public examples](https://yhzhang1992.github.io/#methods)
 
+[Browse 39 methods with runnable synthetic examples, setup instructions and expected outputs](SYNTHETIC_METHODS.md)
+
 Each row links an analytical question to selected examples or references. Code examples illustrate specific parts of the topic.
 
 | Area | Question | Selected resources |
